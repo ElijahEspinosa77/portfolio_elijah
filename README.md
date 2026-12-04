@@ -4,8 +4,6 @@ A responsive, accessible single-page portfolio built with semantic HTML, modern 
 
 The site ships with a complete visual system, two featured projects, dark/light themes, a working mobile menu, scroll animations, and a contact form that validates input and simulates a successful submission entirely in the browser.
 
-> **Before publishing:** the portrait and the two project preview images are illustrated placeholders — replace them with your own photo and real screenshots. The contact form is front-end only; see [Connecting a real form endpoint](#connecting-a-real-form-endpoint).
-
 ---
 
 ## Highlights
@@ -18,7 +16,6 @@ The site ships with a complete visual system, two featured projects, dark/light 
 - **Projects:** two featured cards with category filters, a case-study modal, tech chips, and source links.
 - **Contact form:** client-side validation, character counter, loading state, duplicate-submit guard, success panel, and visual toast.
 - **Extras:** scroll progress bar, reveal-on-scroll animations, typewriter role line, technology marquee, back-to-top button, dynamic footer year, and a PNG favicon.
-- **No image dependencies beyond local SVGs:** the portrait and project previews are hand-built SVG placeholders.
 
 ---
 
@@ -83,65 +80,6 @@ portfolio_elijah/
 ```
 
 ---
-
-## Make it yours
-
-Most edits live in `index.html`. Search for `EDIT:` to jump to the intended places.
-
-### 1. Name, title, and introduction
-
-- `<title>` and the Open Graph tags in `<head>`.
-- The hero section (`#home`): the `h1`, the role line, and the intro paragraph.
-- The footer brand and copyright line.
-
-The hero role line uses a typewriter effect. Edit the `data-typewriter` attribute to change the rotating roles:
-
-```html
-<span
-  class="typewriter"
-  data-typewriter="BS Information Systems Student|Aspiring Web Developer|UI/UX &amp; Front-End Developer"
-></span>
-```
-
-Keep the hidden `.sr-only` sentence in sync with the roles.
-
-### 2. Portrait
-
-Replace `assets/images/profile.jpg` with your own image. If you use a raster image:
-
-1. Put it in `assets/images/` (for example `profile.jpg`).
-2. Update the `src` in the hero.
-3. Keep the `width` and `height` attributes close to a 4:5 ratio to avoid layout shift.
-4. Update the `alt` text.
-
-The current portrait is clearly labelled as placeholder artwork in its `alt` text.
-
-### 3. Social and contact links
-
-Name, email, phone, GitHub, and LinkedIn already point to the real profiles. Update them in the hero, mobile menu, contact list, and footer if anything changes. Search for `ElijahEspinosa77` and `espinosa123elijah` to find every occurrence.
-
-### 4. About and toolkit
-
-- About copy: the two paragraphs in `.about__copy`.
-- Checklist: the three `<li>` items under `.about__list` (education and certifications).
-- Toolkit: the `Languages & web`, `Data & systems`, `Design & productivity`, and `Certifications` groups in `.toolkit`.
-- Services: the three `.service-card` articles.
-- Toolkit year: the `2026` value in `.toolkit__year`.
-
-### 5. Projects
-
-Each project is an `<article class="project-card">`. For every card, update:
-
-- `data-category` (`frontend`, `web-app`, or `ui-ux`) and `data-category-label`.
-- `data-year`.
-- The preview image `src` and `alt`.
-- The meta line, title, short description, and tech chips.
-- The hidden `.project-card__details` block — its paragraph and list feed the case-study modal.
-- The `Source` link URL.
-
-The filter counts are recalculated automatically from the cards, so they stay accurate if you add or remove projects. Add a card with one of the three existing categories, or add a new category and a matching filter button.
-
-The case-study modal reads its content from the card's hidden `.project-card__details` block. You do not need to duplicate the copy.
 
 ### 6. Contact form
 
@@ -250,9 +188,3 @@ The site targets current versions of Chrome, Edge, Firefox, and Safari. It uses 
 - Icons: custom inline SVG sprite.
 - Portrait and project previews: original SVG illustrations created for this demo.
 - No third-party JavaScript libraries.
-
----
-
-## License
-
-The code is provided as a portfolio starter. Replace the demo identity and content before publishing. The placeholder illustrations may be reused or replaced freely.
